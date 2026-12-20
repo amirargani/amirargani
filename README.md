@@ -147,3 +147,15 @@ This results in solutions that automate data workflows, optimize enterprise proc
 | **War3TFTSwitcher** | Legacy Game Version Patch Swapper | `Visual Basic (VB)`, `Windows Registry API`, `Legacy Utility` | [GitHub](https://github.com/amirargani/War3TFTSwitcher) |
 | **MusicBackgroundWinForm** | Audio-Integrated Desktop UI Framework | `C#`, `.NET Framework 4.5.1`, `WinForms`, `WMPLib COM` | [GitHub](https://github.com/amirargani/MusicBackgroundWinForm) |
 | **amirargani.github.io** | Developer Portfolio & Interactive Tech Hub | `JavaScript`, `HTML5`, `CSS3`, `GitHub Pages` | [GitHub](https://github.com/amirargani/amirargani.github.io) |
+
+---
+
+## 🏢 GitHub Organizations
+
+> **Goal:** Provide independent, non-commercial, zero-dependency static web archives and public JSON APIs (`v1`) that automatically synchronize official Christian devotionals, study articles/reading plans, videos, podcasts, audiobooks, e-books, and Bible.com references into fast, searchable, privacy-first GitHub Pages platforms using build-time SQLite (FTS5) and GitHub Actions — with no always-on backend server.
+
+| Organization | Language | Website | GitHub |
+| :--- | :--- | :--- | :--- |
+| **Joyce Meyer English** | English (`LTR`) | [joycemeyer-en.github.io](https://joycemeyer-en.github.io) | [GitHub](https://github.com/joycemeyer-en) |
+| **Joyce Meyer Deutsch** | German (`LTR`) | [joycemeyer-de.github.io](https://joycemeyer-de.github.io) | [GitHub](https://github.com/joycemeyer-de) |
+| **Joyce Meyer Farsi** | Persian / Farsi (`RTL`) | [joycemeyer-fa.github.io](https://joycemeyer-fa.github.io) | [GitHub](https://github.com/joycemeyer-fa) |
